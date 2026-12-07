@@ -1,0 +1,15 @@
+{
+  "simulation_started": "Simulation started with {prey:,} prey and {predators:,} predators.",
+  "both_populations_zero": "Both modeled populations start at zero. The ecosystem is collapsed.",
+  "drought_start": "Drought began. Prey reproduction is reduced to {percent}% of its normal calculated value.",
+  "disease_start": "Disease outbreak began. An additional {percent}% prey mortality rate is active.",
+  "food_shortage_start": "Food shortage began. Predator food availability is reduced to {percent}% of its calculated value.",
+  "event_end": "{event_name} ends after this update.",
+  "food_support_low": "Food shortage detected: predator food support fell below 50%.",
+  "prey_extinction": "Prey population reached extinction.",
+  "predator_extinction": "Predator population reached extinction.",
+  "prey_recovered": "Prey population recovered above half of its starting value.",
+  "predator_recovered": "Predator population recovered above half of its starting value.",
+  "both_extinct_stop": "Both populations are extinct. Simulation stopped early.",
+  "simulation_completed": "Simulation completed."
+}

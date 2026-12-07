@@ -1,0 +1,51 @@
+{
+  "scoring": {
+    "correct_points": 1,
+    "incorrect_points": 0,
+    "correct_feedback": "Correct. {explanation} (+{points} point)",
+    "incorrect_feedback": "Not quite. The best answer is: {answer}. {explanation} (+{points} points)",
+    "no_answer_feedback": "Choose an answer first, then check it."
+  },
+  "questions": {
+    "Normal conditions": {
+      "question": "What does carrying capacity mean in this model?",
+      "options": [
+        "The model's upper limit for the prey population",
+        "The number of predators at the start",
+        "The number of steps in the simulation"
+      ],
+      "correct": 0,
+      "explanation": "The prey growth calculation gets smaller as the prey population approaches the model's carrying-capacity limit."
+    },
+    "Drought": {
+      "question": "Which process does drought directly change in this model?",
+      "options": [
+        "The calculated prey births",
+        "The predator natural-death rate",
+        "The prey carrying-capacity value"
+      ],
+      "correct": 0,
+      "explanation": "Drought multiplies calculated prey births by the drought growth modifier. Existing prey are not instantly reduced by that percentage; natural deaths and predation continue."
+    },
+    "Disease outbreak": {
+      "question": "What does the disease-outbreak rule directly add?",
+      "options": [
+        "Additional prey deaths",
+        "Additional predator births",
+        "A higher prey carrying capacity"
+      ],
+      "correct": 0,
+      "explanation": "The model adds disease mortality to prey deaths during the event window. It does not directly raise predator births or change carrying capacity."
+    },
+    "Food shortage": {
+      "question": "What does the food-shortage event directly reduce?",
+      "options": [
+        "Predator food support",
+        "Prey carrying capacity",
+        "Prey birth rate"
+      ],
+      "correct": 0,
+      "explanation": "Lower food support reduces modeled predator reproduction and increases the starvation term. It does not directly change prey births."
+    }
+  }
+}
