@@ -1,4 +1,4 @@
-# EcoSphere 3.0 — Ecosystem Risk Analyzer
+# EcoSphere 3.0 — Ecosystem Balance Simulator
 
 EcoSphere is a desktop predator–prey simulator for exploring how environmental disturbances affect population trends, extinction risk, and ecosystem stability. It includes a guided learning area, a scenario-based Knowledge Check, and an optional Gemini AI Tutor.
 
